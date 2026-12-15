@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiConsumeAPIUTN006.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+
+            <Label
+                Text="Crud de Usuarios"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+
+            <Entry x:Name="txtId" Placeholder="Ingrese el Id de usuario" />
+            <Entry x:Name="txtName" Placeholder="Ingrese el nombre del usuario" />
+            <Entry x:Name="txtEmail" Placeholder="Ingrese el email del usuario" />
+
+            <Button x:Name="cmdCrear" Text="Crear" Clicked="cmdCrear_Clicked" />
+            <Button x:Name="cmdLeer" Text="Leer" Clicked="cmdLeer_Clicked" />
+            <Button x:Name="cmdActualizar" Text="Actualizar" Clicked="cmdActualizar_Clicked" />
+            <Button x:Name="cmdBorrar" Text="Borrar" Clicked="cmdBorrar_Clicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
